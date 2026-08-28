@@ -1,0 +1,79 @@
+﻿<!doctype html>
+<html lang="en" data-page="home">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="StudyPilot is your personalized AI study planner.">
+	<title>StudyPilot | Study What Matters</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<div class="page-glow page-glow--one"></div>
+	<div class="page-glow page-glow--two"></div>
+	<header class="site-header">
+		<nav class="navbar container" aria-label="Main navigation">
+			<a class="brand" href="index.html" aria-label="StudyPilot home">
+				<span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+				<span>Study<span class="brand-accent">Pilot</span></span>
+			</a>
+			<div class="nav-links" data-nav-links>
+				<a href="index.html" data-page-link="home">Home</a>
+				<a href="assessment.html" data-page-link="assessment">Assessment</a>
+				<a href="results.html" data-page-link="results">Results</a>
+				<a href="study-plan.html" data-page-link="study-plan">Study Plan</a>
+				<a href="dashboard.html" data-page-link="dashboard">Dashboard</a>
+				<a href="subjects.html" data-page-link="subjects">Subjects</a>
+				<a href="progress.html" data-page-link="progress">Progress</a>
+				<a href="ai-tutor.html" data-page-link="ai-tutor">AI Tutor</a>
+				<a class="mobile-profile-link" href="profile.html" data-page-link="profile">Profile</a>
+			</div>
+			<div class="nav-actions">
+				<button class="icon-button notification-button" type="button" aria-label="View notifications"><span class="notification-dot"></span>Bell</button>
+				<a class="avatar" href="profile.html" aria-label="Open profile">AM</a>
+				<a class="button button--primary button--nav" href="assessment.html"><span>Start Assessment</span><span class="button-arrow">&rarr;</span></a>
+				<button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button>
+			</div>
+		</nav>
+	</header>
+
+	<main>
+		<section class="hero container">
+			<div class="hero-copy reveal">
+				<div class="eyebrow"><span class="status-pulse"></span> The AI study planner for what matters next</div>
+				<h1>Stop Guessing<br>What to Study.<br><em>Study What Matters.</em></h1>
+				<p class="hero-text">StudyPilot uses AI to analyze your strengths, weaknesses, exam deadline and available study time to create a personalized study plan that adapts as you improve.</p>
+				<div class="hero-actions">
+					<a class="button button--primary" href="assessment.html">Build My Study Plan <span class="button-arrow">&rarr;</span></a>
+					<a class="text-link" href="dashboard.html">Explore Dashboard <span>&rarr;</span></a>
+				</div>
+				<div class="hero-proof"><div class="avatar-stack"><span>JR</span><span>SK</span><span>LN</span></div><span>Trusted by <strong>12,000+</strong> focused students</span></div>
+			</div>
+			<div class="hero-visual reveal reveal-delay">
+				<div class="dashboard-window">
+					<div class="window-bar"><div class="window-dots"><span></span><span></span><span></span></div><span class="window-title">My study cockpit</span><span class="window-date">AI plan / Today</span></div>
+					<div class="window-content">
+						<div class="preview-heading"><div><span class="muted-label">YOUR NEXT MILESTONE</span><h2>Exam preparation</h2></div><span class="days-left"><strong>14</strong> DAYS LEFT</span></div>
+						<div class="preparation-row"><div><span class="muted-label">PREPARATION</span><strong>62<span>%</span></strong></div><div class="preparation-meter"><i></i></div></div>
+						<div class="priority-list"><div class="list-heading"><span>Priority topics</span><span class="list-meta">Based on your latest assessment</span></div><div class="priority-row"><span>Probability</span><div class="mini-progress"><i style="width:32%"></i></div><strong>32%</strong><span class="priority-dot priority-dot--danger"></span></div><div class="priority-row"><span>Trigonometry</span><div class="mini-progress"><i style="width:41%"></i></div><strong>41%</strong><span class="priority-dot priority-dot--danger"></span></div><div class="priority-row"><span>Calculus</span><div class="mini-progress"><i style="width:58%"></i></div><strong>58%</strong><span class="priority-dot priority-dot--warning"></span></div><div class="priority-row"><span>Matrices</span><div class="mini-progress"><i style="width:82%"></i></div><strong>82%</strong><span class="priority-dot priority-dot--success"></span></div></div>
+						<div class="ai-insight"><span class="insight-spark">AI</span><div><span class="muted-label">AI INSIGHT</span><p>Probability needs more attention based on your latest assessment.</p></div></div>
+					</div>
+				</div>
+				<div class="floating-card floating-card--time"><span class="float-icon">+</span><div><strong>3h 20m</strong><small>available today</small></div></div>
+				<div class="floating-card floating-card--focus"><span class="float-check">✓</span><div><strong>Focus found</strong><small>plan adapted just now</small></div></div>
+			</div>
+		</section>
+		<section class="value-strip container"><span>Designed around your reality</span><div><span>Exam-aware</span><span>Adaptive</span><span>Momentum-building</span></div></section>
+		<section class="problem-section container">
+			<div class="section-heading"><span class="eyebrow">The study problem</span><h2>Students Don't Need<br><em>More Content.</em></h2><p>They need to know what matters.</p></div>
+			<div class="problem-grid"><article class="problem-card"><span class="problem-number">01</span><span class="problem-icon">▦</span><h3>Too Much Content</h3><p>"I don't know what to study first."</p></article><article class="problem-card"><span class="problem-number">02</span><span class="problem-icon">◷</span><h3>Limited Time</h3><p>"I have only 3 hours today."</p></article><article class="problem-card"><span class="problem-number">03</span><span class="problem-icon">◇</span><h3>No Personalization</h3><p>"Everyone gets the same study plan."</p></article></div>
+		</section>
+		<section class="how-section container"><div class="section-heading"><span class="eyebrow">A clearer way forward</span><h2>From scattered<br><em>to certain.</em></h2></div><div class="steps-grid"><article class="step"><span>01</span><h3>Assess</h3><p>Find out what you actually know.</p></article><article class="step"><span>02</span><h3>Analyze</h3><p>AI identifies your strengths and weaknesses.</p></article><article class="step"><span>03</span><h3>Plan</h3><p>AI creates your personalized schedule.</p></article><article class="step"><span>04</span><h3>Adapt</h3><p>Your plan changes as you improve.</p></article></div></section>
+		<section class="final-cta container"><div><span class="eyebrow"><span class="status-pulse"></span> Your next best session is waiting</span><h2>Ready to Study Smarter?</h2></div><a class="button button--primary" href="assessment.html">Create My Study Plan <span class="button-arrow">&rarr;</span></a></section>
+	</main>
+	<script src="script.js?v=global-ai-1"></script>
+</body>
+</html>
+

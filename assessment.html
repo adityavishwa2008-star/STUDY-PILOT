@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-page="assessment">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A focused StudyPilot assessment to personalize your study plan.">
+  <title>Assessment | StudyPilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="assessment.css">
+</head>
+<body>
+  <div class="page-glow page-glow--one"></div>
+  <div class="page-glow page-glow--two"></div>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="StudyPilot home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>Study<span class="brand-accent">Pilot</span></span></a>
+      <div class="nav-links" data-nav-links>
+        <a href="index.html" data-page-link="home">Home</a><a href="assessment.html" data-page-link="assessment">Assessment</a><a href="results.html" data-page-link="results">Results</a><a href="study-plan.html" data-page-link="study-plan">Study Plan</a><a href="dashboard.html" data-page-link="dashboard">Dashboard</a><a href="subjects.html" data-page-link="subjects">Subjects</a><a href="progress.html" data-page-link="progress">Progress</a><a href="ai-tutor.html" data-page-link="ai-tutor">AI Tutor</a><a class="mobile-profile-link" href="profile.html" data-page-link="profile">Profile</a>
+      </div>
+      <div class="nav-actions"><button class="icon-button notification-button" type="button" aria-label="View notifications"><span class="notification-dot"></span>Bell</button><a class="avatar" href="profile.html" aria-label="Open profile">AM</a><a class="button button--primary button--nav" href="assessment.html"><span>Start Assessment</span><span class="button-arrow">&rarr;</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button></div>
+    </nav>
+  </header>
+
+  <main class="assessment-page container">
+    <section class="assessment-intro reveal">
+      <div class="eyebrow"><span class="status-pulse"></span> A short check-in for a sharper plan</div>
+      <h1>Let's Find Out What<br><em>You Actually Know.</em></h1>
+      <p>Take a short assessment so our AI can identify your strengths and weaknesses.</p>
+    </section>
+
+    <section class="assessment-shell" aria-label="StudyPilot assessment">
+      <div class="assessment-status">
+        <div class="question-count"><span>Question</span><strong data-question-number>1</strong><span>of 20</span></div>
+        <div class="assessment-progress"><div class="progress-track"><i data-progress-bar></i></div><strong data-progress-label>5%</strong></div>
+        <div class="estimated-time"><span class="clock-icon">◷</span><div><span>Estimated time</span><strong>10 minutes</strong></div></div>
+      </div>
+
+      <div class="question-card" data-question-card>
+        <div class="question-meta"><span class="subject-chip" data-subject>Mathematics</span><span class="meta-divider">/</span><span data-topic>Probability</span><span class="difficulty-pill" data-difficulty>Medium</span></div>
+        <div class="question-heading"><span class="question-label">Question <span data-question-number-label>01</span></span><span class="confidence-label">Choose one answer</span></div>
+        <h2 data-question-text>Two dice are rolled simultaneously. What is the probability of getting a sum of 7?</h2>
+        <div class="answer-list" role="radiogroup" aria-label="Answer choices" data-answer-list></div>
+        <div class="question-footer"><span class="saved-note" data-saved-note>Answer autosaves as you go</span><span class="keyboard-note">Select an answer to continue</span></div>
+      </div>
+
+      <div class="assessment-actions"><button class="ghost-button" type="button" data-previous disabled>&larr; Previous</button><div><button class="skip-button" type="button" data-skip>Skip <span>&rarr;</span></button><button class="button button--primary next-button" type="button" data-next>Next <span class="button-arrow">&rarr;</span></button></div></div>
+    </section>
+  </main>
+  <script src="script.js?v=global-ai-1"></script>
+  <script src="assessment.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-page="study-plan">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Your AI-generated personalized StudyPilot study plan.">
+  <title>Study Plan | StudyPilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="study-plan.css">
+</head>
+<body>
+  <div class="page-glow page-glow--one"></div><div class="page-glow page-glow--two"></div>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="index.html" aria-label="StudyPilot home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>Study<span class="brand-accent">Pilot</span></span></a>
+    <div class="nav-links" data-nav-links><a href="index.html" data-page-link="home">Home</a><a href="assessment.html" data-page-link="assessment">Assessment</a><a href="results.html" data-page-link="results">Results</a><a href="study-plan.html" data-page-link="study-plan">Study Plan</a><a href="dashboard.html" data-page-link="dashboard">Dashboard</a><a href="subjects.html" data-page-link="subjects">Subjects</a><a href="progress.html" data-page-link="progress">Progress</a><a href="ai-tutor.html" data-page-link="ai-tutor">AI Tutor</a><a class="mobile-profile-link" href="profile.html" data-page-link="profile">Profile</a></div>
+    <div class="nav-actions"><button class="icon-button notification-button" type="button" aria-label="View notifications"><span class="notification-dot"></span>Bell</button><a class="avatar" href="profile.html" aria-label="Open profile">AM</a><a class="button button--primary button--nav" href="assessment.html"><span>Start Assessment</span><span class="button-arrow">&rarr;</span></a><button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button></div>
+  </nav></header>
+
+  <main class="plan-page container">
+    <section class="plan-hero reveal"><div><div class="eyebrow"><span class="status-pulse"></span> Your adaptive study path</div><h1>Your Personalized<br><em>Study Plan.</em></h1><p>AI has created a study schedule based on your preparation, exam deadline and available time.</p></div><div class="plan-orbit" aria-hidden="true"><div class="orbit-core"><span>AI</span><strong>62%</strong><small>prepared</small></div><i class="orbit-dot orbit-dot--one"></i><i class="orbit-dot orbit-dot--two"></i><i class="orbit-dot orbit-dot--three"></i></div></section>
+    <section class="plan-summary" aria-label="Plan summary"><div class="summary-item"><span class="summary-icon">▣</span><div><span>Exam</span><strong>NDA Mathematics</strong></div></div><div class="summary-item"><span class="summary-icon">14</span><div><span>Days remaining</span><strong>14 days</strong></div></div><div class="summary-item"><span class="summary-icon">3h</span><div><span>Daily study time</span><strong>3 Hours</strong></div></div><div class="summary-item summary-item--readiness"><span class="summary-icon">◒</span><div><span>Preparation</span><strong>62%</strong></div><div class="summary-progress"><i></i></div></div></section>
+
+    <section class="plan-layout"><div class="timeline-column"><div class="timeline-heading"><div><span class="eyebrow">Your roadmap</span><h2>14-Day Study Plan</h2></div><span class="timeline-meta">3h / day <span>•</span> 42h total</span></div><div class="timeline" data-timeline></div></div><aside class="plan-sidebar"><div class="why-card"><div class="why-card-head"><span class="why-icon">AI</span><div><span class="muted-label">AI EXPLANATION</span><h2>Why this plan?</h2></div></div><p>Probability received additional study time because your assessment accuracy is low and the topic has high exam importance.</p><div class="why-stats"><span><strong>+45 min</strong><small>to Probability</small></span><span><strong>14 days</strong><small>to build momentum</small></span></div></div><div class="update-card"><div class="update-top"><span class="update-icon">↗</span><div><span class="muted-label">AI PLAN UPDATE</span><h2>A smarter adjustment</h2></div><span class="update-live">LIVE</span></div><div class="update-topic"><strong>Probability</strong><div class="duration-change"><span data-old-duration>30 min</span><span class="change-arrow">&rarr;</span><strong data-new-duration>75 min</strong></div></div><p data-update-reason>Your recent performance shows that Probability needs additional practice.</p><button class="update-button" type="button" data-view-update>View AI Update <span>&rarr;</span></button><div class="update-confirmation" data-update-confirmation>Plan adjusted for your next session.</div></div></aside></section>
+
+    <section class="plan-actions"><div><span class="eyebrow"><span class="status-pulse"></span> Ready when you are</span><h2>Make today count.</h2></div><div class="plan-buttons"><a class="button button--primary" href="dashboard.html">Start Today's Plan <span class="button-arrow">&rarr;</span></a><button class="outline-button" type="button" data-adjust-plan>Adjust Plan</button><button class="outline-button" type="button" data-regenerate-plan>Regenerate Plan</button></div><span class="action-feedback" data-action-feedback aria-live="polite"></span></section>
+  </main>
+  <script src="script.js?v=global-ai-1"></script><script src="study-plan.js"></script>
+</body>
+</html>
